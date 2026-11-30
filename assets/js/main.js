@@ -156,19 +156,19 @@
       title: "Nutella",
       tag: "Toppings",
       desc: "El topping estrella. Nutella generosa sobre tu bubble waffle.",
-      img: "assets/img/belgis-9.png"
+      img: "assets/img/belgis-1.png"
     },
     dulce: {
       title: "Dulce de leche",
       tag: "Clásico",
       desc: "El clásico argentino. Dulce de leche sobre waffle recién hecho.",
-      img: "assets/img/belgis-10.png"
+      img: "assets/img/belgis-2.png"
     },
     especial: {
       title: "Especial de la casa",
       tag: "Especial",
       desc: "La combinación que más sale. Preguntanos por el especial del día.",
-      img: "assets/img/belgis-11.png"
+      img: "assets/img/belgis-3.png"
     }
   };
 
