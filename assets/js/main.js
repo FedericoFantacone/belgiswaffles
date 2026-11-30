@@ -126,49 +126,49 @@
       title: "Bubble clásico",
       tag: "Clásico",
       desc: "Waffle burbuja recién hecho, dorado y crocante por fuera, tierno por dentro. La base de todo.",
-      img: "assets/img/belgis-4.png"
+      img: "assets/img/belgis-4.png?v=4"
     },
     helado: {
       title: "Con helado",
       tag: "Con helado",
       desc: "Bubble waffle relleno de helado cremoso. El combo que todos eligen.",
-      img: "assets/img/belgis-5.png"
+      img: "assets/img/belgis-5.png?v=4"
     },
     toppings: {
       title: "Toppings a elección",
       tag: "Toppings",
       desc: "Chips, frutas, salsas y más. Armá tu waffle con lo que más te guste.",
-      img: "assets/img/belgis-6.png"
+      img: "assets/img/belgis-6.png?v=4"
     },
     chocolate: {
       title: "Chocolate",
       tag: "Clásico",
       desc: "Bubble waffle con chocolate. Para los que no negocian el dulce.",
-      img: "assets/img/belgis-7.png"
+      img: "assets/img/belgis-7.png?v=4"
     },
     frutal: {
       title: "Frutal",
       tag: "Con helado",
       desc: "Fresco y liviano. Waffle con frutas y helado para los días de calor.",
-      img: "assets/img/belgis-8.png"
+      img: "assets/img/belgis-8.png?v=4"
     },
     nutella: {
       title: "Nutella",
       tag: "Toppings",
       desc: "El topping estrella. Nutella generosa sobre tu bubble waffle.",
-      img: "assets/img/belgis-1.png"
+      img: "assets/img/belgis-1.png?v=4"
     },
     dulce: {
       title: "Dulce de leche",
       tag: "Clásico",
       desc: "El clásico argentino. Dulce de leche sobre waffle recién hecho.",
-      img: "assets/img/belgis-2.png"
+      img: "assets/img/belgis-2.png?v=4"
     },
     especial: {
       title: "Especial de la casa",
       tag: "Especial",
       desc: "La combinación que más sale. Preguntanos por el especial del día.",
-      img: "assets/img/belgis-3.png"
+      img: "assets/img/belgis-3.png?v=4"
     }
   };
 
