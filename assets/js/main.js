@@ -139,52 +139,10 @@
       tag: "Dulce",
       desc: "Fondue de chocolate Águila y frambuesas.",
       img: "assets/img/belgis-3.png?v=5"
-    },
-    namur: {
-      title: "Namur",
-      tag: "Dulce",
-      desc: "Pasta marroc, cofler y cuadrados marroc.",
-      img: "assets/img/belgis-4.png?v=5"
-    },
-    westende: {
-      title: "Westende",
-      tag: "Salado",
-      desc: "Jamón crudo, rúcula y queso gratinado.",
-      img: "assets/img/belgis-5.png?v=5"
-    },
-    amberes: {
-      title: "Amberes",
-      tag: "Salado",
-      desc: "Jamón cocido con queso gratinado.",
-      img: "assets/img/belgis-6.png?v=5"
-    },
-    floreffe: {
-      title: "Floreffe",
-      tag: "Salado",
-      desc: "Queso gratinado, rúcula y tomates cherry.",
-      img: "assets/img/belgis-7.png?v=5"
-    },
-    dinant: {
-      title: "Dinant",
-      tag: "Dulce",
-      desc: "Dulce de leche, salsa y chips de chocolate.",
-      img: "assets/img/belgis-8.png?v=5"
-    },
-    gante: {
-      title: "Gante",
-      tag: "Dulce",
-      desc: "Pasta de pistacho con chocolate blanco y chocolate pistacho.",
-      img: "assets/img/belgis-1.png?v=5"
-    },
-    mons: {
-      title: "Mons",
-      tag: "Dulce",
-      desc: "Pasta de chocotorta con chocolinas.",
-      img: "assets/img/belgis-2.png?v=5"
     }
   };
 
-var dialog = doc.getElementById("product-dialog");
+  var dialog = doc.getElementById("product-dialog");
   var dialogImg = doc.getElementById("product-dialog-img");
   var dialogTag = doc.getElementById("product-dialog-tag");
   var dialogTitle = doc.getElementById("product-dialog-title");
@@ -222,7 +180,7 @@ var dialog = doc.getElementById("product-dialog");
     });
   }
 
-  /* Order form -> WhatsApp ---------------------------------------------- */
+  /* Order form -> Instagram ---------------------------------------------- */
   var form = doc.getElementById("order-form");
   var status = doc.getElementById("form-status");
   if (form) {
