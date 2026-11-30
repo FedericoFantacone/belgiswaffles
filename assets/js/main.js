@@ -122,57 +122,69 @@
 
   /* Product dialog ------------------------------------------------------- */
   var products = {
-    bubble: {
-      title: "Bubble clásico",
-      tag: "Clásico",
-      desc: "Waffle burbuja recién hecho, dorado y crocante por fuera, tierno por dentro. La base de todo.",
-      img: "assets/img/belgis-4.png?v=4"
+    bruselas: {
+      title: "Bruselas",
+      tag: "Dulce",
+      desc: "Nutella, Oreos y 1 fruta a elección (banana, frutilla o frambuesa).",
+      img: "assets/img/belgis-1.png?v=5"
     },
-    helado: {
-      title: "Con helado",
-      tag: "Con helado",
-      desc: "Bubble waffle relleno de helado cremoso. El combo que todos eligen.",
-      img: "assets/img/belgis-5.png?v=4"
+    waterloo: {
+      title: "Waterloo",
+      tag: "Dulce",
+      desc: "Nutella y barritas Kinder.",
+      img: "assets/img/belgis-2.png?v=5"
     },
-    toppings: {
-      title: "Toppings a elección",
-      tag: "Toppings",
-      desc: "Chips, frutas, salsas y más. Armá tu waffle con lo que más te guste.",
-      img: "assets/img/belgis-6.png?v=4"
+    ardenas: {
+      title: "Ardenas",
+      tag: "Dulce",
+      desc: "Fondue de chocolate Águila y frambuesas.",
+      img: "assets/img/belgis-3.png?v=5"
     },
-    chocolate: {
-      title: "Chocolate",
-      tag: "Clásico",
-      desc: "Bubble waffle con chocolate. Para los que no negocian el dulce.",
-      img: "assets/img/belgis-7.png?v=4"
+    namur: {
+      title: "Namur",
+      tag: "Dulce",
+      desc: "Pasta marroc, cofler y cuadrados marroc.",
+      img: "assets/img/belgis-4.png?v=5"
     },
-    frutal: {
-      title: "Frutal",
-      tag: "Con helado",
-      desc: "Fresco y liviano. Waffle con frutas y helado para los días de calor.",
-      img: "assets/img/belgis-8.png?v=4"
+    westende: {
+      title: "Westende",
+      tag: "Salado",
+      desc: "Jamón crudo, rúcula y queso gratinado.",
+      img: "assets/img/belgis-5.png?v=5"
     },
-    nutella: {
-      title: "Nutella",
-      tag: "Toppings",
-      desc: "El topping estrella. Nutella generosa sobre tu bubble waffle.",
-      img: "assets/img/belgis-1.png?v=4"
+    amberes: {
+      title: "Amberes",
+      tag: "Salado",
+      desc: "Jamón cocido con queso gratinado.",
+      img: "assets/img/belgis-6.png?v=5"
     },
-    dulce: {
-      title: "Dulce de leche",
-      tag: "Clásico",
-      desc: "El clásico argentino. Dulce de leche sobre waffle recién hecho.",
-      img: "assets/img/belgis-2.png?v=4"
+    floreffe: {
+      title: "Floreffe",
+      tag: "Salado",
+      desc: "Queso gratinado, rúcula y tomates cherry.",
+      img: "assets/img/belgis-7.png?v=5"
     },
-    especial: {
-      title: "Especial de la casa",
-      tag: "Especial",
-      desc: "La combinación que más sale. Preguntanos por el especial del día.",
-      img: "assets/img/belgis-3.png?v=4"
+    dinant: {
+      title: "Dinant",
+      tag: "Dulce",
+      desc: "Dulce de leche, salsa y chips de chocolate.",
+      img: "assets/img/belgis-8.png?v=5"
+    },
+    gante: {
+      title: "Gante",
+      tag: "Dulce",
+      desc: "Pasta de pistacho con chocolate blanco y chocolate pistacho.",
+      img: "assets/img/belgis-1.png?v=5"
+    },
+    mons: {
+      title: "Mons",
+      tag: "Dulce",
+      desc: "Pasta de chocotorta con chocolinas.",
+      img: "assets/img/belgis-2.png?v=5"
     }
   };
 
-  var dialog = doc.getElementById("product-dialog");
+var dialog = doc.getElementById("product-dialog");
   var dialogImg = doc.getElementById("product-dialog-img");
   var dialogTag = doc.getElementById("product-dialog-tag");
   var dialogTitle = doc.getElementById("product-dialog-title");
