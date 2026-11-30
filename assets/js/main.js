@@ -1,4 +1,4 @@
-/* DOV Pastelería · interacciones */
+/* Belgis Waffles · interacciones */
 (function () {
   "use strict";
 
@@ -182,7 +182,7 @@
   function openProduct(key) {
     var p = products[key];
     if (!p || !dialog) return;
-    if (dialogImg) { dialogImg.src = p.img; dialogImg.alt = p.title + " de DOV"; }
+    if (dialogImg) { dialogImg.src = p.img; dialogImg.alt = p.title + " de Belgis"; }
     if (dialogTag) dialogTag.textContent = p.tag;
     if (dialogTitle) dialogTitle.textContent = p.title;
     if (dialogDesc) dialogDesc.textContent = p.desc;
